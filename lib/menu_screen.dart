@@ -5,6 +5,8 @@ import 'package:flutter_learning/l10n/app_localizations.dart';
 import 'package:flutter_learning/settings/settings_tile.dart';
 import 'package:flutter_learning/smartheard/screens/smartheard_menu.dart';
 
+import 'riverpod_tutorial/riverpod_tutorial.dart';
+
 class MenuScreen extends StatelessWidget {
   const MenuScreen({super.key});
 
@@ -50,6 +52,10 @@ class MenuScreen extends StatelessWidget {
             MenuButton(
               label: 'Smartheard',
               destination: SmartheardMenu(),
+            ),
+                        MenuButton(
+              label: 'Riverpod tutorial',
+              destination: RiverpodTudorial(),
             ),
           ],
         ),
